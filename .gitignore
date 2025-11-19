@@ -1,0 +1,11 @@
+node_modules/
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.snm
+*.nav
+*.bcf
+*.toc
+*.run.xml
