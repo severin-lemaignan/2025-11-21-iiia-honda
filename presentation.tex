@@ -100,7 +100,7 @@
 % General presentation settings
 %--------------------------------------------------------------------------
 
-\title{\Large Ejercicio 3:\newline Visión}
+\title{\Large SocialMinds: Research Perspectives}
 \subtitle{~}
 \date{Barcelona -- {\bf 29 Jan 2025}}
 \author{Séverin Lemaignan}
@@ -156,7 +156,7 @@
 
 \imageframe[scale=0.95]{figs/big-picture/echos-big-picture}
 
-\againframe<2>{core_research}
+%\againframe<2>{core_research}
 
 \begin{frame}{RECENT ROLES (1)}
     \begin{itemize}
@@ -167,6 +167,7 @@
                 \item[--] Definition of the {\bf Social Robotics R\&D roadmap}
                 \item[--] Definition the {\bf AI R\&D roadmap}
             \end{itemize}
+            \pause
         \item \textbf{Associate professor in AI and Social Robotics} at Bristol Robotics Lab
             \begin{itemize}
                 \item[--] \textbf{Supervision of 2 groups} (embodied cognition and autonomous
@@ -176,38 +177,45 @@
                 \item[--] Managing \textbf{$>$€1M funding}
             \end{itemize}
 
+            \pause
         \item Previously \textbf{established and led cHRI group at EPFL}; now
             internationally recognised
 
+            \pause
         \item \textbf{10+ years of teaching experience}; both at undergraduate
             and Master level
-        \item \textbf{R3 habilitation} from the Spanish government
+
+%            \pause
+%        \item \textbf{R3 habilitation} from the Spanish government
     \end{itemize}
 
 \end{frame}
 
 \begin{frame}{RECENT ROLES (2)}
 
-
     \begin{columns}
         \begin{column}{0.6\linewidth}
-    \begin{itemize}
-        \item \textbf{General Chair} of IEEE/ACM HRI'25
-        \item Currently \textbf{Programme committee/editorial board} of
-            \underline{Frontiers In Robotics and
-            AI}; HRI; RSS; IROS; \underline{IJCAI}
-        \item Invited member of the \textbf{Steering committee} +
-            \textbf{Organisation committee} of ACM/IEEE HRI since 2016
-    \end{itemize}
 
+            \only<1>{
+                \begin{itemize}
+                    \item \textbf{General Chair} of IEEE/ACM HRI'25
+                    \item Currently \textbf{Programme committee/editorial board} of
+                        \underline{Frontiers In Robotics and
+                        AI}; HRI; RSS; IROS; \underline{IJCAI}
+                    \item Invited member of the \textbf{Steering committee} +
+                        \textbf{Organisation committee} of ACM/IEEE HRI since 2016
+                \end{itemize}
 
-    \begin{itemize}
-        \item \textbf{Invited to co-author the upcoming \emph{Responsible
-            Robotics} EU roadmap}
-        \item \textbf{Invited expert to EU} on child-robot interaction
-        \item \textbf{Scientific advisor for UNICEF} on ethics of cHRI
-    \end{itemize}
+                }
+                \only<2>{
 
+                    \begin{itemize}
+                        \item \textbf{Co-author of the recently published \emph{Responsible
+                            Robotics Roadmap}}
+                        \item \textbf{Invited expert to EU} on child-robot interaction
+                        \item \textbf{Scientific advisor for UNICEF} on ethics of cHRI
+                    \end{itemize}
+                    }
         \end{column}
 
         \begin{column}{0.4\linewidth}
@@ -320,7 +328,7 @@
 %
 %\end{frame}
 
-\begin{frame}<1-3>[label=sota]{State-of-the-art in Generative AI for robotics}
+\begin{frame}{GENERATIVE AI FOR ROBOTICS: SOTA}
 
     \begin{center}
         \includegraphics<1>[width=\linewidth]{figs-extra/sota-ai/1.jpg}
@@ -330,8 +338,7 @@
 \end{frame}
 
 
-\begin{frame}{NEW RESEARCH VENUES}
-
+\begin{frame}{GENERATIVE AI FOR ROBOTICS: SOTA}
     \begin{center}
         \bf
         State-of-art is genuinely impressive; exciting time to work on embodied
@@ -355,7 +362,6 @@
 
 \end{frame}
 
-\againframe<2>{sota}
 
 %\begin{frame}{}
 %    \begin{center}
@@ -385,14 +391,20 @@
 %\end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\begin{frame}<1-4>[label=palsota]{Our work on grounded neuro-morphic architectures}
-
-    \begin{center}
-        \includegraphics<1>[width=\linewidth]{figs-extra/sota-pal/llm-arch}
-        \includegraphics<2>[width=\linewidth]{figs-extra/sota-pal/llm-prompts}
-        \includegraphics<3>[width=\linewidth]{figs-extra/sota-pal/symbolic_knowledge}
-        \includegraphics<4>[width=\linewidth]{figs-extra/sota-pal/remap}
-    \end{center}
+\begin{frame}[label=palsota]{OUR WORK ON GROUNDED NEURO-MORPHIC ARCHITECTURES}
+    \only<1>{
+        \begin{center}
+            \video{10cm}{figs-extra/sota-pal/llm_demo_small.mp4?start=22&autostart&noaudio}
+        \end{center}
+    }
+    \only<2->{
+        \begin{center}
+            \includegraphics<2>[width=0.9\linewidth]{figs-extra/sota-pal/llm-arch}
+            \includegraphics<3>[width=\linewidth]{figs-extra/sota-pal/llm-prompts}
+            \includegraphics<4>[width=\linewidth]{figs/remap/remap}
+            \includegraphics<5>[width=\linewidth]{figs-extra/sota-pal/symbolic_knowledge}
+        \end{center}
+        }
 \end{frame}
 
 
@@ -435,6 +447,11 @@
 %    \end{center}
 %\end{frame}
 
+\imageframe[color=black, caption=That work remains central to deploy to the real-world]{figs/safely/image72-cropped.jpg}
+
+\section[BASIC RESEARCH]{BASIC RESEARCH IN ARTIFICIAL SOCIAL COGNITION}
+
+
 \begin{frame}{FOUR AXES}
         \large
 
@@ -470,10 +487,7 @@
 \end{frame}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section[AXIS 1]{Axis 1\newline\bf Social Embeddings: a computational model of
-social situations}
-
-\begin{frame}{Social embeddings: concept}
+\begin{frame}{SOCIAL EMBEDDINGS: CONCEPT}
     \begin{columns}
         \begin{column}{0.5\linewidth}
     \begin{center}
@@ -498,17 +512,17 @@ social situations}
     \end{columns}
 \end{frame}
 
-%{
-%    \paper{Lemaignan et al., {\bf Social Embeddings: Concept and Initial Investigation}, Open Research Europe,
-%    2024}
-%\begin{frame}{Social embeddings: initial investigation}
+{
+    \paper{Lemaignan et al., {\bf Social Embeddings: Concept and Initial Investigation}, Open Research Europe,
+    2024}
+\begin{frame}{SOCIAL EMBEDDINGS: INTUITION}
 %    \begin{columns}
 %        \begin{column}{0.7\linewidth}
-%            \begin{center}
+            \begin{center}
 %                %\includegraphics[width=0.3\linewidth]{social_embeddings/image18}
 %                %\includegraphics[width=0.4\linewidth]{social_embeddings/image23}
 %
-%                \includegraphics<1->[width=0.7\linewidth]{social_embeddings/image10}
+                \includegraphics<1->[width=0.9\linewidth]{social_embeddings/image10}
 %
 %                \vspace{1em}
 %
@@ -525,7 +539,7 @@ social situations}
 %                \bf What are the next steps?
 %            }
 %
-%            \end{center}
+            \end{center}
 %        \end{column}
 %        \begin{column}{0.3\linewidth}
 %            \begin{center}
@@ -534,8 +548,14 @@ social situations}
 %        \end{column}
 %    \end{columns}
 %
-%\end{frame}
-%}
+\end{frame}
+}
+
+\imageframe{figs/social_embeddings/social_situation_gen_1}
+\imageframe{figs/social_embeddings/social_situation_gen_2}
+\imageframe{figs/social_embeddings/social_situation_gen_3}
+
+
 %
 %\begin{frame}{Social description construction 1/2}
 %
@@ -640,10 +660,10 @@ social situations}
 %
 %\end{frame}
 
-\section[AXIS 2]{Axis 2\newline\bf Real-time socio-physical context representation}
+{
+    \paper{Mohamed et al., {\bf Context Matters: Understanding Socially Appropriate Affective Responses Via Sentence Embeddings}, ICSR, 2024}
 
-
-\begin{frame}{Social situation appraisal and context 1/2} 
+\begin{frame}{SOCIAL SITUATION APPRAISAL AND CONTEXT} 
 
     Consider a social embedding $E$ with:
 
@@ -660,10 +680,10 @@ social situations}
 
 \end{frame}
 
-\begin{frame}{Social situation appraisal and context 2/2}
+\begin{frame}{SOCIAL SITUATION APPRAISAL AND CONTEXT}
 
     Importance of {\bf contextualized} social
-    situations~\parencite{mohamed2024context}:
+    situations:
 
     $e'_1 = E$(`\emph{I am telling a joke; people are laughing}')
 
@@ -674,17 +694,18 @@ social situations}
 
     {\bf Can we condition $E$ so that $\delta_{e'_1, r^+} < \delta_{e'_2, r^+}$?}
 
-    \pause
-    \vspace{2em}
-
-
-    Requires a precise definition of context. Yet, conflicting definitions in
-    the literature: eg~\parencite{vinciarelli2009social}, \parencite{nigam2015social},
-    \parencite{althaus2004navigation}, \parencite{castellano2012detecting})
+%    \pause
+%    \vspace{2em}
+%
+%
+%    Requires a precise definition of context. Yet, conflicting definitions in
+%    the literature: eg~\parencite{vinciarelli2009social}, \parencite{nigam2015social},
+%    \parencite{althaus2004navigation}, \parencite{castellano2012detecting})
 
 \end{frame}
+}
 
-\begin{frame}{Social dynamics and predictions 1/2}
+\begin{frame}{SOCIAL DYNAMICS AND PREDICTIONS}
 
 
     Promising application of social embeddings: {\bf formal representation and
@@ -706,7 +727,7 @@ social situations}
 
 \end{frame}
 
-\begin{frame}{Social dynamics and predictions 2/2}
+\begin{frame}{SOCIAL DYNAMICS AND PREDICTIONS}
 
     \begin{center}
         \includegraphics[width=0.3\linewidth]{figs/social_embeddings/social-dynamics}
@@ -719,7 +740,7 @@ social situations}
     \begin{itemize}
         \item trajectory {\it extrapolation} in embedding space maps to
             {\bf social state prediction}
-        \item {\it discontinuities} map to {\bf brutal social situation changes}, that
+        \item {\it discontinuities} map to {\bf sudden social situation changes}, that
             might be critical to the situation assessment and timely response of
             the robot
     \end{itemize}
@@ -741,28 +762,24 @@ social situations}
 {
     \paper{Ferrini et al., {\bf reMap: Spatially-grounded and Queryable
     Semantics for Interactive Robots}, ICSR, 2024}
-\begin{frame}{Socio-physical mapping}
-
-    \only<1>{
-        Question of the {\bf physical grounding of the social situations}
-        (including referential environment).
-
-        Current SotA approach with {\bf reMap}, currently developed by my PhD
-        student L. Ferrini.
-    }
+\begin{frame}{SOCIO-PHYSICAL GROUNDING}
 
     \begin{center}
-        \includegraphics<2>[width=0.8\linewidth]{remap/remap1}
-        \includegraphics<3>[width=0.8\linewidth]{remap/remap2}
+        Current SotA approach with {\bf reMap}. Next: {\bf Training of a joint embedding?}
+
+    %\begin{center}
+    %    \includegraphics<2>[width=0.8\linewidth]{remap/remap1}
+    %    \includegraphics<3>[width=0.8\linewidth]{remap/remap2}
+    %\end{center}
+
+    \includegraphics[width=0.8\linewidth]{figs/social_embeddings/remap_embeddings}
+
+ %       Currently, reMap generates a symbolic world representation.
+
+  %      Open research question: Integration with social embeddings? {\bf
+    %}
+
     \end{center}
-
-    \only<4>{
-        Currently, reMap generates a symbolic world representation.
-
-        Open research question: Integration with social embeddings? {\bf
-        Training of a joint embedding?}
-
-    }
 
 \end{frame}
 }
@@ -800,9 +817,9 @@ social situations}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\section[AXIS 3]{Axis 3\newline\bf Hybrid AI for teleologic socio-cognitive robotic architectures}
+%\section[AXIS 3]{Axis 3\newline\bf Hybrid AI for teleologic socio-cognitive robotic architectures}
 
-\begin{frame}{Artificial cognitive architectures}
+\begin{frame}{ARTIFICIAL COGNITIVE ARCHITECTURES}
 
     Extensive literature on cognitive
     architectures~\parencite{vernon2007survey,kingdon2008review}; mostly on
@@ -828,31 +845,31 @@ social situations}
     \end{center}
 \end{frame}
 
-\begin{frame}{Hybrid AI for socio-cognitive (robot) architectures}
+\begin{frame}{HYBRID AI FOR SOCIO-COGNITIVE (ROBOT) ARCHITECTURES}
     \begin{center}
         \includegraphics[width=0.9\linewidth]{figs/architectures/comasi-archi}
     \end{center}
 
 \end{frame}
 
-\begin{frame}{Human-at-the-centre methodology}
-    \begin{center}
-        \includegraphics[width=0.45\linewidth]{architectures/arbitration}
-    \end{center}
-
-    \begin{itemize}
-        \item<+-> {\bf intrinsic social
-            motivation}~\parencite{oudeyer2005playground} via
-            \textbf{crowd-sourced pro-social goals} (eg `be caring', `appear
-            alive') drives long-term behaviours: in effect, building a {\bf social
-                            teleology}~\parencite{wrede2012towards}
-        \item<+-> \textbf{short-term/domain-specific policies learned} via
-            interactive reinforcement learning
-            (IRL)~\parencite{winkle2021leador}
-        \item<+-> \textbf{cognitive arbitration} between the two, based on eg
-            \textbf{RL for experience transfer}~\parencite{madden2004transfer} 
-    \end{itemize}
-\end{frame}
+%\begin{frame}{Human-at-the-centre methodology}
+%    \begin{center}
+%        \includegraphics[width=0.45\linewidth]{architectures/arbitration}
+%    \end{center}
+%
+%    \begin{itemize}
+%        \item<+-> {\bf intrinsic social
+%            motivation}~\parencite{oudeyer2005playground} via
+%            \textbf{crowd-sourced pro-social goals} (eg `be caring', `appear
+%            alive') drives long-term behaviours: in effect, building a {\bf social
+%                            teleology}~\parencite{wrede2012towards}
+%        \item<+-> \textbf{short-term/domain-specific policies learned} via
+%            interactive reinforcement learning
+%            (IRL)~\parencite{winkle2021leador}
+%        \item<+-> \textbf{cognitive arbitration} between the two, based on eg
+%            \textbf{RL for experience transfer}~\parencite{madden2004transfer} 
+%    \end{itemize}
+%\end{frame}
 
 
 %\begin{frame}{Responsible, human-in-the-loop, Embodied AI}
@@ -906,47 +923,47 @@ social situations}
 %    \end{center}
 %\end{frame}
 
-\begin{frame}{Neuro-morphic architecture: Hybrid transformers/symbolic AI}
-
-    \only<1>{Exciting open research questions, both algorithmic, and cognitive.
-    }
-
-    \only<2>{
-        From the {\bf algorithmic standpoint}, active research field, with
-        multiple integration routes~\parencite{pan2024unifying}, including:
-
-        \begin{itemize}
-            \item prompt engineering
-            \item knowledge graph embeddings
-            \item KG-constrained LLMs
-        \end{itemize}
-
-        \begin{center}
-            \includegraphics[height=3cm]{figs/symbolic-reasoning/pan2024unifying-approaches}
-        \end{center}
-
-    }
-
-    \only<3> {
-        From the {\bf cognitive standpoint}, several cognitive models can be mapped back to the hybrid AI question.
-
-        For instance:
-
-    \begin{itemize}
-        \item {\bf simulation theory} like
-            in~\cite{schillaci2016exploration} ({\it predictive processing}) and
-            the HAMMER architecture~\parencite{demiris2006hierarchical}
-
-        \item {\bf dual process theory}~\parencite{evans2008dual} of cognition
-
-        \begin{itemize}
-            \item Type 1 processing: fast and intuitive
-            \item Type 2 processing: slow and reflexive
-        \end{itemize}
-    \end{itemize}
-    }
-
-\end{frame}
+%\begin{frame}{Neuro-morphic architecture: Hybrid transformers/symbolic AI}
+%
+%    \only<1>{Exciting open research questions, both algorithmic, and cognitive.
+%    }
+%
+%    \only<2>{
+%        From the {\bf algorithmic standpoint}, active research field, with
+%        multiple integration routes~\parencite{pan2024unifying}, including:
+%
+%        \begin{itemize}
+%            \item prompt engineering
+%            \item knowledge graph embeddings
+%            \item KG-constrained LLMs
+%        \end{itemize}
+%
+%        \begin{center}
+%            \includegraphics[height=3cm]{figs/symbolic-reasoning/pan2024unifying-approaches}
+%        \end{center}
+%
+%    }
+%
+%    \only<3> {
+%        From the {\bf cognitive standpoint}, several cognitive models can be mapped back to the hybrid AI question.
+%
+%        For instance:
+%
+%    \begin{itemize}
+%        \item {\bf simulation theory} like
+%            in~\cite{schillaci2016exploration} ({\it predictive processing}) and
+%            the HAMMER architecture~\parencite{demiris2006hierarchical}
+%
+%        \item {\bf dual process theory}~\parencite{evans2008dual} of cognition
+%
+%        \begin{itemize}
+%            \item Type 1 processing: fast and intuitive
+%            \item Type 2 processing: slow and reflexive
+%        \end{itemize}
+%    \end{itemize}
+%    }
+%
+%\end{frame}
 
 
 %\begin{frame}{MIXED METHODS}
@@ -974,10 +991,10 @@ social situations}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section[AXIS 4]{Axis 4\newline\bf Generative AI for socially-congruent action
-generation}
+%\section[AXIS 4]{Axis 4\newline\bf Generative AI for socially-congruent action
+%generation}
 
-\begin{frame}{Generation of socially congruent behaviours}
+\begin{frame}{GENERATION OF SOCIALLY CONGRUENT BEHAVIOURS}
 
     \begin{columns}
         \begin{column}{0.5\linewidth}
@@ -1009,43 +1026,45 @@ generation}
 
 \end{frame}
 
-\imageframe[color=black]{figs/roboscopie-3}
+\videoframe[0.56]{figs/roboscopie/roboscopie.webm?autostart&noaudio&start=90}
+\videoframe[0.56]{figs/generative-simulation/genesis-house.mp4?autostart&noaudio}
+\imageframe[color=black, caption=Genesis x TheSims?]{figs/generative-simulation/themehospital}
 
-\begin{frame}{Building open datasets for action generation}
-    \centering
-    \begin{columns}
-        \begin{column}{0.6\linewidth}
-            \centering
-            \includegraphics[height=3.5cm]{generative-behaviours/immersive-teleoperation}
-        \end{column}
-        \begin{column}{0.4\linewidth}
-            \centering
-            \includegraphics[height=3.5cm]{generative-behaviours/husky}
-        \end{column}
-    \end{columns}
+%\begin{frame}{Building open datasets for action generation}
+%    \centering
+%    \begin{columns}
+%        \begin{column}{0.6\linewidth}
+%            \centering
+%            \includegraphics[height=3.5cm]{generative-behaviours/immersive-teleoperation}
+%        \end{column}
+%        \begin{column}{0.4\linewidth}
+%            \centering
+%            \includegraphics[height=3.5cm]{generative-behaviours/husky}
+%        \end{column}
+%    \end{columns}
+%
+%    \only<1>{
+%        \begin{itemize}
+%            \item \textbf{Immersive technologies} to build datasets
+%            \item \textbf{Transdiscplinary approach}, incl. arts: choreographer, sound
+%                expert
+%        \end{itemize}
+%        
+%        {\bf Can not be a single-lab effort!}
+%    }
+%    \only<2>{
+%
+%        \begin{itemize}
+%            \item {\bf Create a LabORA-wide} partnership \partner{labora}
+%            \item {\bf EU project TRIBES2}: 5 robots, 5 hospitals, 5 months
+%                \partner{ghent} \partner{radboud} \partner{iit} \partner{bremen}
+%            \item {\bf Launch ``Open-X-Embodiement for social interaction''
+%                initiative}, leveraging the HRI community
+%        \end{itemize}
+%    }
+%\end{frame}
 
-    \only<1>{
-        \begin{itemize}
-            \item \textbf{Immersive technologies} to build datasets
-            \item \textbf{Transdiscplinary approach}, incl. arts: choreographer, sound
-                expert
-        \end{itemize}
-        
-        {\bf Can not be a single-lab effort!}
-    }
-    \only<2>{
-
-        \begin{itemize}
-            \item {\bf Create a LabORA-wide} partnership \partner{labora}
-            \item {\bf EU project TRIBES2}: 5 robots, 5 hospitals, 5 months
-                \partner{ghent} \partner{radboud} \partner{iit} \partner{bremen}
-            \item {\bf Launch ``Open-X-Embodiement for social interaction''
-                initiative}, leveraging the HRI community
-        \end{itemize}
-    }
-\end{frame}
-
-\begin{frame}{Objective: SoRoML, GenAI for socially congruent behaviour generation}
+\begin{frame}{AIM: SoRoML, GenAI FOR SOCIALLY CONGRUENT BEHAVIOUR GENERATION}
     \begin{center}
         \includegraphics[width=0.8\linewidth]{figs-extra/sota-ai/rtx2}
     \end{center}
@@ -1062,43 +1081,43 @@ generation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\begin{frame}{SUMMARY}
-
-    \begin{columns}
-        \begin{column}{0.5\linewidth}
-        \large
-
-        {\bf 
-        \icon{cognitive-modeling-icon} \icon{ai-icon} Computational model of social situations
-        }
-
-        \vspace{1em}
-
-        {\bf
-        \icon{sit-ass-icon} Socio-physical context representation
-        }
-
-        \vspace{1em}
-
-        {\bf
-        \icon{arch-icon} \icon{human-centered-icon} Hybrid teleologic socio-cognitive architectures
-        }
-
-        \vspace{1em}
-
-        {\bf
-        \icon{action-icon} Generative AI for socially-congruent actions
-        }
-            
-        \end{column}
-        \begin{column}{0.5\linewidth}
-            \begin{center}
-                \includegraphics[width=\linewidth]{figs/big-picture/big-picture-csic}
-            \end{center}
-        \end{column}
-    \end{columns}
-
-\end{frame}
+%\begin{frame}{SUMMARY}
+%
+%    \begin{columns}
+%        \begin{column}{0.5\linewidth}
+%        \large
+%
+%        {\bf 
+%        \icon{cognitive-modeling-icon} \icon{ai-icon} Computational model of social situations
+%        }
+%
+%        \vspace{1em}
+%
+%        {\bf
+%        \icon{sit-ass-icon} Socio-physical context representation
+%        }
+%
+%        \vspace{1em}
+%
+%        {\bf
+%        \icon{arch-icon} \icon{human-centered-icon} Hybrid teleologic socio-cognitive architectures
+%        }
+%
+%        \vspace{1em}
+%
+%        {\bf
+%        \icon{action-icon} Generative AI for socially-congruent actions
+%        }
+%            
+%        \end{column}
+%        \begin{column}{0.5\linewidth}
+%            \begin{center}
+%                \includegraphics[width=\linewidth]{figs/big-picture/big-picture-csic}
+%            \end{center}
+%        \end{column}
+%    \end{columns}
+%
+%\end{frame}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %\section{INTEGRATION IIIA-CSIC}
@@ -1250,7 +1269,7 @@ generation}
 %
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{SOCIALMINDS: A VISION FOR EMBODIED SOCIAL AI IN BARCELONA}
+\section[VISION]{SOCIALMINDS: A VISION FOR EMBODIED SOCIAL AI IN BARCELONA}
 
 \begin{frame}{UNIQUE WINDOW OF OPPORTUNITY}
 
@@ -1286,7 +1305,7 @@ generation}
             \begin{itemize}
                 \item state-of-art compute resources and engineering know-how for deep ML
                     with Barcelona Supercomputing Centre \partner{bsc}
-                \item world-leading manufacturer of interactive social mobile robots
+                \item world-leading manufacturer of interactive social mobile robots \partner{pal}
                 \item world-class labs + universities in computer sciences and
                 robotics\\
                 \partner{iri} \partner{upc} \partner{uab} \partner{upf}
@@ -1299,7 +1318,7 @@ generation}
                 \vspace{-4em}
                 {\bf Access to funding}
 
-                Two high-profile programmes just announced:
+                Two high-profile programmes recently announced:
 
                 \begin{itemize}
                     \item AI Factory: €198M for Barcelona
@@ -1310,9 +1329,12 @@ generation}
             \only<5>{
                 \vspace{-7em}
                 \begin{center}
+                    \includegraphics[width=0.4\columnwidth]{figs/logos/socialminds-ai-lab-color-full}
+
+                    \vspace{1em}
                     \Large
                     \bf
-                    Let's seize that opportunity!
+                    Joining the momentum!
                 \end{center}
             }
 

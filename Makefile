@@ -7,6 +7,7 @@ TARGET=$(TEXTARGETS:.tex=.pdf)
 
 DOT=$(wildcard figs/*.dot)
 SVG=$(wildcard figs/*.svg)
+SVG+=$(wildcard figs/logos/*.svg)
 SVG+=$(wildcard figs-extra/*.svg)
 SVG+=$(wildcard figs-extra/sota-pal/*.svg)
 SVG+=$(wildcard figs/*/*.svg)
